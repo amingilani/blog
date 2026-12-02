@@ -121,3 +121,30 @@ Ordered roughly by priority within each section.
 - [ ] Animate the ham radio equations (Ohm's law, resonance, wavelength) as interactive widgets.
 - [ ] Per-post OG images generated with Hugo image filters (title on a template), since most posts have no cover.
 - [ ] Add a "last updated" date (`ShowLastMod`) now that `enableGitInfo` is on in production.
+
+## ✍️ Import "writing elsewhere"
+
+Republish articles from other sites here, crediting the original. PaperMod supports this out of the box:
+
+```yaml
+canonicalURL: "https://www.toptal.com/..."   # emits <link rel="canonical"> pointing at the original
+ShowCanonicalLink: true                      # shows "Originally published at toptal.com" under the title
+date: <original publish date>                # keep the original date, not the import date
+```
+
+- Keep the original publication date and add a short note at the top, e.g. *"Originally published on Toptal in 2019."*
+- Toptal owns the articles you wrote for them. Check their republishing terms first. If full reposts aren't allowed,
+  post a summary or excerpt with the canonical link.
+- Bring images into the post's page bundle rather than hotlinking.
+- Remove each one from the "Writing elsewhere" list on the About page (`content/about.md`) once it's imported, or link to the local copy.
+
+Articles:
+- [ ] Toptal: Effective CI/CD deployment pipeline: https://www.toptal.com/devops/effective-ci-cd-deployment-pipeline
+- [ ] Toptal: Rails service objects: https://www.toptal.com/ruby-on-rails/rails-service-objects-tutorial
+- [ ] Toptal: Security best practices for remote teams: https://www.toptal.com/remote/best-security-practices-for-remote-teams
+- [ ] Toptal: Unlimited-scale hosting with GitHub Pages and Cloudflare: https://www.toptal.com/github/unlimited-scale-web-hosting-github-pages-cloudflare
+- [ ] HackerNoon: Please use Git: https://hackernoon.com/please-use-git-da3bea7d1234
+- [ ] HackerNoon: Passwords are dead: https://hackernoon.com/passwords-are-dead-its-the-future-e3e95affd9a6
+      (overlaps with the Secure Passwords series. Consider merging it into that series instead)
+- [ ] HackerNoon: Using custom slugs for Rails URLs: https://hackernoon.com/using-custom-slugs-for-rails-urls-500eb3f58f3c
+- [ ] Also on the old Toptal resume: an SDR tutorial and a Lightning Network explainer. Find their URLs.
