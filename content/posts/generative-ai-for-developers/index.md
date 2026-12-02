@@ -2,7 +2,7 @@
 title: "Generative AI for Developers"
 date: 2023-07-12T19:16:00-04:00
 draft: true
-tags: ["Amateur Radio", "News Update", "Clares", "New Era"]
+tags: ["amateur radio", "news update", "clares", "new era"]
 author: "Amin Shah Gilani"
 showToc: true
 TocOpen: true

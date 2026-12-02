@@ -2,7 +2,7 @@
 title: "New Chapter: I'm Taking Over Clares!"
 date: 2023-07-12T19:16:00-04:00
 draft: false
-tags: ["Amateur Radio", "News Update", "Clares", "New Era"]
+tags: ["amateur radio", "news update", "clares", "new era"]
 author: "Amin Shah Gilani"
 showToc: false
 TocOpen: true
@@ -30,7 +30,6 @@ editPost:
 editorNotes:
   - "Broken link: [Clares](clares.ca) is relative -> https://clares.ca"
   - "Body starts with an H1 repeating the title, so the title shows twice"
-  - "Tag capitalisation inconsistent with other posts"
 ---
 # I'm Taking Over Clares!
 
