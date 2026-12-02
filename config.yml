@@ -78,7 +78,7 @@ params:
     # home-info mode
     homeInfoParams:
         Title: "Hi there \U0001F44B"
-        Content: Welcome to a collection of my musings. You'll find more about me at [gilani.me](https://gilani.me).
+        Content: Welcome to a collection of my musings. You'll find more [about me here](/about/).
 
     socialIcons:
         - name: github
@@ -110,10 +110,10 @@ menu:
           name: tags
           url: /tags/
           weight: 20
-        - identifier: gilani.me
-          name: gilani.me
-          url: https://gilani.me
-          weight: 30
+        - identifier: about
+          name: about
+          url: /about/
+          weight: 10
 
 taxonomies:
   tag: tags
