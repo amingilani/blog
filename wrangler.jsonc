@@ -9,6 +9,10 @@
   // 301s to it with the same path. Keep CANONICAL_HOST, the build -b URL and
   // baseURL in config.yml in sync.
   "vars": { "CANONICAL_HOST": "amin.gilani.me" },
+  // Careful: CI deploys (no terminal) don't ask before taking over a hostname.
+  // Wrangler then replaces any existing Custom Domain or DNS record for it, so a
+  // typo naming another gilani.me subdomain would silently hijack it on push.
+  // This list is also the full set: a hostname removed here is detached on deploy.
   "routes": [
     { "pattern": "amin.gilani.me", "custom_domain": true },
     { "pattern": "blog.gilani.me", "custom_domain": true }
