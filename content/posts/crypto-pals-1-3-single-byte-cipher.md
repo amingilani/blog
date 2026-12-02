@@ -20,6 +20,14 @@ editPost:
     URL: "https://github.com/amingilani/blog/tree/main/content"
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
+# Proofreading notes (not rendered). Remove each line once fixed.
+editorNotes:
+  - "Typo: 'filteration' -> 'filtering'"
+  - "Grammar: 'with following three formats' -> 'with the following'"
+  - "Grammar: 'I realize most common letter' -> 'the most common letter'"
+  - "Grammar: 'The third format worked, when I manually scanned...' is awkward"
+  - "Docstring typos: 'a hexadecimal numbers' -> 'number'; 'betwen' -> 'between'; Returns section doesn't match the tuple returned"
+  - "Code comment '# repeat until' is cut off"
 ---
 
 This problem is where the tediousness took off. I've spent about 5 hours on this. While I understood some of the hints, everything took a while to get right, especially when I started making assumptions. I used CyberChef to work out the solution manually, and so I don't know if that's considered cheating, and my filteration is a bit weak. I hope it won't come back to bite me in the future challenges.

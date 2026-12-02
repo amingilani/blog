@@ -26,6 +26,11 @@ editPost:
     URL: "https://github.com/amingilani/blog/tree/main/content"
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
+# Proofreading notes (not rendered). Remove each line once fixed.
+editorNotes:
+  - "Broken link: [Clares](clares.ca) is relative -> https://clares.ca"
+  - "Body starts with an H1 repeating the title, so the title shows twice"
+  - "Tag capitalisation inconsistent with other posts"
 ---
 # I'm Taking Over Clares!
 

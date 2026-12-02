@@ -20,6 +20,14 @@ editPost:
     URL: "https://github.com/amingilani/blog/tree/main/content"
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
+# Proofreading notes (not rendered). Remove each line once fixed.
+editorNotes:
+  - "Grammar: 'quick, and short nuggets' -> 'quick and short'"
+  - "Grammar: 'solve a few the cryptopals challenges' -> 'a few of the'"
+  - "Redundant: 'I honestly don't fully understand ... to be honest'"
+  - "Maths: second bullet writes Pr[A => 0 in ind-cpa-1] = 0 but describes 'outputting 1'; stray '= 0' and 0/1 mismatch"
+  - "Body starts with an H1 repeating the title, so the title shows twice"
+  - "Inline MathJax script duplicates the site-wide one"
 ---
 
 

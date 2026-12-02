@@ -20,6 +20,14 @@ editPost:
     URL: "https://github.com/amingilani/blog/tree/main/content"
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
+# Proofreading notes (not rendered). Remove each line once fixed.
+editorNotes:
+  - "Typo: 'artifical' -> 'artificial'"
+  - "Typo: 'apmeres' -> 'amperes'"
+  - "Power section: the voltage bullet ends with '.' instead of ','"
+  - "Dipole section refers to 'the Radio Wavelength Calculation and Velocity Factor section'; actual heading is 'Radio Wavelength Calculation in a Medium'"
+  - "Dipole section applies VF, then says 'assuming the antenna is in free space' -- contradictory"
+  - "Body starts with an H1 repeating the title, so the title shows twice"
 ---
 
 # Essential Equations for Amateur Radio Operators: A Handy Reference

@@ -25,6 +25,16 @@ editPost:
     URL: "https://github.com/amingilani/blog/tree/main/content"
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
+# Proofreading notes (not rendered). Remove each line once fixed.
+editorNotes:
+  - "Typo: 'better than other' -> 'others'"
+  - "Grammar: 'why these passwords mathematically more secure' -> 'are mathematically'"
+  - "Grammar: '13.7 E9 years old. It would take...' -> comma, not full stop"
+  - "Grammar: 'We'll also understand why how passwords are stored' -> drop 'why'"
+  - "Inconsistent: 'over the next two weeks' vs 'By the third week'"
+  - "Maths: '2.1 E26 E38 years' is garbled. 7776^12 / 325.11 EH/s ~= 1.5e26 s ~= 4.8e18 years ~= 350 million x age of universe (not 15.6 quadrillion). Check."
+  - "Maths: 155 vs 152 bits is 2^3 = 8x, not '3 times more secure'"
+  - "Link http://archive.today -> https://"
 ---
 
 

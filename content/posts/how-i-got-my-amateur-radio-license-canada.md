@@ -19,6 +19,19 @@ ShowPostNavLinks: true
 editPost:
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
+# Proofreading notes (not rendered). Remove each line once fixed.
+editorNotes:
+  - "Grammar: 'ask all questions I wanted' -> 'all the questions'"
+  - "Alt text on second-practice.png says 'My first attempt' -> 'second attempt'"
+  - "Typo: 'The instructions in the email lead me' -> 'led'"
+  - "Typo: 'line-separate file' -> 'line-separated'"
+  - "Grammar: 'my friend Badar Jamal (AP2BDR) and a fellow member of' -> '(AP2BDR), a fellow member of'"
+  - "Typo (alt text): 'certifcate' -> 'certificate'"
+  - "Term: 'intermediary frequency amplifier' -> 'intermediate frequency'"
+  - "Typo: 'hang out on the air sometimes' -> 'sometime'"
+  - "Consistency: 'call-sign' once, 'callsign' elsewhere"
+  - "Body starts with an H1 repeating the title, so the title shows twice"
+  - "Inline MathJax script duplicates the site-wide one"
 ---
 
 

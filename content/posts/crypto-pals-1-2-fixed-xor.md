@@ -21,6 +21,10 @@ editPost:
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
 
+# Proofreading notes (not rendered). Remove each line once fixed.
+editorNotes:
+  - "Code comment '# convert the to decimal' -> '# convert to hex'"
+  - "Title style: 'Crypto Pals' vs 'Cryptopals' in part 1"
 ---
 
 I found this a bit too easy. My first solution worked well, and I didn't learn anything new by attempting this challenge.

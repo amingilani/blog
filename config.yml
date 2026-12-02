@@ -75,6 +75,9 @@ params:
               url: tags
 
     # home-info mode
+    # Proofreading notes:
+    #   - Content: "Welcome a collection" -> "Welcome to a collection"
+    #   - Menu labels mix case ("Home" vs "categories", "tags"); the categories page is empty on main
     homeInfoParams:
         Title: "Hi there \U0001F44B"
         Content: Welcome a collection of my musings. You'll find more about me at [gilani.me](https://gilani.me).
