@@ -28,7 +28,6 @@ editPost:
     appendFilePath: true # to append file path to Edit link
 # Proofreading notes (not rendered). Remove each line once fixed.
 editorNotes:
-  - "Broken link: [Clares](clares.ca) is relative -> https://clares.ca"
   - "Body starts with an H1 repeating the title, so the title shows twice"
 # Old URL from before posts moved under /blog/
 aliases: ["/2023/07/new-chapter-im-taking-over-clares/"]
@@ -37,7 +36,7 @@ aliases: ["/2023/07/new-chapter-im-taking-over-clares/"]
 
 Hello OMs, YLs, radio-folk, and radio enthusiasts! 👋
 
-I've got some exciting news to share with you today. I'm Amin Gilani, VE3EQL on the air, and I've recently taken over the reins at [Clares](clares.ca).  Clares has been everyone's favourite free resource for mastering both Basic and Advanced Canadian amateur radio licenses for the past decade.
+I've got some exciting news to share with you today. I'm Amin Gilani, VE3EQL on the air, and I've recently taken over the reins at [Clares](https://clares.ca).  Clares has been everyone's favourite free resource for mastering both Basic and Advanced Canadian amateur radio licenses for the past decade.
 
 First off, let's recognize Al Hatch, VA6HAL, for all his work. Al's the dedicated individual who crafted Clares into the treasure trove it is today, meticulously recording, updating and managing these invaluable courses over the past decade. I know firsthand how helpful Clares is -- I used it to study for my own Basic and Advanced licenses. Al leaves some big shoes and I hope I can fill them.
 
