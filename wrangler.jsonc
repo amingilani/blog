@@ -4,17 +4,20 @@
   "main": "worker/index.js",
   "compatibility_date": "2026-11-30",
 
-  // Phase 1: preview on upcoming.gilani.me.
-  // Phase 2 (cutover): set CANONICAL_HOST and the build -b URL to amin.gilani.me,
-  // replace the route with amin.gilani.me + blog.gilani.me, update baseURL in config.yml.
-  "vars": { "CANONICAL_HOST": "upcoming.gilani.me" },
-  "routes": [{ "pattern": "upcoming.gilani.me", "custom_domain": true }],
+  // amin.gilani.me is the site. Every other hostname routed here (blog.gilani.me)
+  // 301s to it with the same path. Keep CANONICAL_HOST, the build -b URL and
+  // baseURL in config.yml in sync.
+  "vars": { "CANONICAL_HOST": "amin.gilani.me" },
+  "routes": [
+    { "pattern": "amin.gilani.me", "custom_domain": true },
+    { "pattern": "blog.gilani.me", "custom_domain": true }
+  ],
   "workers_dev": false,
   "preview_urls": false,
 
   "build": {
     // public/ is wiped first so stale files from old builds never get uploaded.
-    "command": "rm -rf public && hugo --gc --minify -b https://upcoming.gilani.me/"
+    "command": "rm -rf public && hugo --gc --minify -b https://amin.gilani.me/"
   },
   "assets": {
     "directory": "./public",
