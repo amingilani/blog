@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30">
+  <!-- Glider (same as the favicon), single colour as Safari's mask-icon requires -->
+  <path fill="none" stroke="#000" stroke-width="1" d="M.5 .5h29v29H.5zM10.5 .5v29M19.5 .5v29M.5 10.5h29M.5 19.5h29"/>
+  <g fill="#000">
+    <circle cx="15" cy="5.5" r="3.5"/>
+    <circle cx="24.5" cy="15" r="3.5"/>
+    <circle cx="5.5" cy="24.5" r="3.5"/>
+    <circle cx="15" cy="24.5" r="3.5"/>
+    <circle cx="24.5" cy="24.5" r="3.5"/>
+  </g>
+</svg>
