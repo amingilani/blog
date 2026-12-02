@@ -85,6 +85,12 @@ params:
     socialIcons:
         - name: github
           url: "https://github.com/amingilani"
+        - name: linkedin
+          url: "https://www.linkedin.com/in/amingilani"
+        - name: ycombinator
+          url: "https://news.ycombinator.com/user?id=amingilani"
+        - name: email
+          url: "mailto:helloamin@gilani.me?subject=Hi%2C%20I%20was%20on%20your%20site"
 
     cover:
         hidden: true # hide everywhere but not in structured data
