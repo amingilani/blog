@@ -24,7 +24,7 @@ markup:
 params:
     mainSections: ["blog"]  # the section that holds posts (content/blog)
     env: production # to enable google analytics, opengraph, twitter-cards and schema.
-    title: Amin Gilani's Blog
+    title: Amin Gilani
     description: "Amin Gilani's Blog"
     keywords: [Blog, Portfolio, PaperMod]
     author: Amin Shah Gilani
