@@ -107,6 +107,10 @@ params:
         keys: ["title", "permalink", "summary", "content"]
 menu:
     main:
+        - identifier: blog
+          name: blog
+          url: /posts/
+          weight: 5
         - identifier: tags
           name: tags
           url: /tags/
