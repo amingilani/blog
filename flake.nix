@@ -17,6 +17,7 @@
           packages = [
             pkgs.hugo # site generator (standard edition is enough: no Sass)
             pkgs.git # theme is a git submodule; also used by enableGitInfo
+            pkgs.wrangler # deploys the site as a Cloudflare Worker (wrangler.jsonc)
           ];
           shellHook = ''
             echo "$(hugo version | cut -d' ' -f1-2). Run: hugo server"

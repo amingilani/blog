@@ -10,3 +10,9 @@ hugo.darwin
 hugo.linux
 
 # End of https://www.toptal.com/developers/gitignore/api/hugo
+
+# Wrangler
+.wrangler/
+
+# macOS
+.DS_Store
