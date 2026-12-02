@@ -1,0 +1,14 @@
+/* The tag pills reuse .post-tags, but on list pages they sit inside .post-content,
+   which adds list padding and link underlines. Undo those. */
+.post-content .tag-list {
+  padding: 0;
+  margin: 0;
+}
+
+.post-content .tag-list li {
+  margin: 0;
+}
+
+.post-content .tag-list a {
+  box-shadow: none;
+}

@@ -1,0 +1,6 @@
+{{- /* All tags as theme-styled pills, most-used first. Usage: {{< tag-list >}} */ -}}
+<ul class="post-tags tag-list">
+  {{- range site.Taxonomies.tags.ByCount }}
+  <li><a href="{{ .Page.RelPermalink }}">{{ .Name }} <sup>{{ .Count }}</sup></a></li>
+  {{- end }}
+</ul>

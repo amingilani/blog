@@ -4,3 +4,5 @@ title: "Musings"
 aliases: ["/posts/"]
 description: "Welcome to a collection of my loosely connected thoughts, and occasionally coherent ideas."
 ---
+
+{{< tag-list >}}

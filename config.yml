@@ -112,10 +112,6 @@ menu:
           name: blog
           url: /blog/
           weight: 5
-        - identifier: tags
-          name: tags
-          url: /tags/
-          weight: 20
         - identifier: about
           name: about
           url: /about/
