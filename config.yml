@@ -25,7 +25,7 @@ params:
     mainSections: ["blog"]  # the section that holds posts (content/blog)
     env: production # to enable google analytics, opengraph, twitter-cards and schema.
     title: Amin Gilani
-    description: "Amin Gilani's Blog"
+    description: "Amin Gilani: dad, software builder and ham radio operator (VE3EQL) in the Greater Toronto Area, writing about what he learns along the way."
     keywords: [Blog, Portfolio, PaperMod]
     author: Amin Shah Gilani
     # author: ["Me", "You"] # multiple authors
