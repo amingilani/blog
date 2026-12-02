@@ -55,7 +55,7 @@ params:
         # safari_pinned_tab: "<link / abs url>"
 
     label:
-        text: "Home"
+        text: "Amin Gilani"
         icon: "https://amin.gilani.me/icons/icon-48x48.png"
         iconHeight: 35
 
