@@ -80,10 +80,6 @@ params:
         Content: Welcome a collection of my musings. You'll find more about me at [gilani.me](https://gilani.me).
 
     socialIcons:
-        - name: twitter
-          url: "https://twitter.com/amingilani"
-        - name: stackoverflow
-          url: "https://stackoverflow.com"
         - name: github
           url: "https://github.com/amingilani"
 
