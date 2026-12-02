@@ -48,15 +48,16 @@ params:
     assets:
         # disableHLJS: true # to disable highlight.js
         # disableFingerprinting: true
-        # favicon: "<link / abs url>"
-        favicon16x16: "https://amin.gilani.me/favicon-16x16.png"
-        favicon32x32: "https://amin.gilani.me/favicon-32x32.png"
-        apple_touch_icon: "https://amin.gilani.me/icons/icon-48x48.png"
+        # Icons live in static/ so the site doesn't depend on amin.gilani.me
+        favicon: "favicon-32x32.png"
+        favicon16x16: "favicon-16x16.png"
+        favicon32x32: "favicon-32x32.png"
+        apple_touch_icon: "apple-touch-icon.png"
         # safari_pinned_tab: "<link / abs url>"
 
     label:
         text: "Amin Gilani"
-        icon: "https://amin.gilani.me/icons/icon-48x48.png"
+        icon: "/icons/icon-48x48.png"
         iconHeight: 35
 
     # profile-mode
