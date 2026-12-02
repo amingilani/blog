@@ -28,6 +28,8 @@ editorNotes:
   - "Dipole section refers to 'the Radio Wavelength Calculation and Velocity Factor section'; actual heading is 'Radio Wavelength Calculation in a Medium'"
   - "Dipole section applies VF, then says 'assuming the antenna is in free space' -- contradictory"
   - "Body starts with an H1 repeating the title, so the title shows twice"
+# Old URL from before posts moved under /blog/
+aliases: ["/2023/06/essential-equations-for-amateur-radio-operators-a-handy-reference/"]
 ---
 
 # Essential Equations for Amateur Radio Operators: A Handy Reference

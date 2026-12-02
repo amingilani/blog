@@ -28,6 +28,8 @@ editorNotes:
   - "Grammar: 'The third format worked, when I manually scanned...' is awkward"
   - "Docstring typos: 'a hexadecimal numbers' -> 'number'; 'betwen' -> 'between'; Returns section doesn't match the tuple returned"
   - "Code comment '# repeat until' is cut off"
+# Old URL from before posts moved under /blog/
+aliases: ["/2021/05/crypto-pals-3-of-set-1-single-byte-cipher/"]
 ---
 
 This problem is where the tediousness took off. I've spent about 5 hours on this. While I understood some of the hints, everything took a while to get right, especially when I started making assumptions. I used CyberChef to work out the solution manually, and so I don't know if that's considered cheating, and my filteration is a bit weak. I hope it won't come back to bite me in the future challenges.

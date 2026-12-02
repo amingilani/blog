@@ -28,6 +28,8 @@ editorNotes:
   - "Maths: second bullet writes Pr[A => 0 in ind-cpa-1] = 0 but describes 'outputting 1'; stray '= 0' and 0/1 mismatch"
   - "Body starts with an H1 repeating the title, so the title shows twice"
   - "Inline MathJax script duplicates the site-wide one"
+# Old URL from before posts moved under /blog/
+aliases: ["/2021/05/ive-set-up-my-blog-yet-again/"]
 ---
 
 

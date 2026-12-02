@@ -32,6 +32,8 @@ editorNotes:
   - "Consistency: 'call-sign' once, 'callsign' elsewhere"
   - "Body starts with an H1 repeating the title, so the title shows twice"
   - "Inline MathJax script duplicates the site-wide one"
+# Old URL from before posts moved under /blog/
+aliases: ["/2021/10/how-i-got-my-amateur-radio-license-in-canada/"]
 ---
 
 

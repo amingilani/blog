@@ -35,6 +35,8 @@ editorNotes:
   - "Maths: '2.1 E26 E38 years' is garbled. 7776^12 / 325.11 EH/s ~= 1.5e26 s ~= 4.8e18 years ~= 350 million x age of universe (not 15.6 quadrillion). Check."
   - "Maths: 155 vs 152 bits is 2^3 = 8x, not '3 times more secure'"
   - "Link http://archive.today -> https://"
+# Old URL from before posts moved under /blog/
+aliases: ["/2022/12/secure-passwords-1-making-a-good-password/"]
 ---
 
 

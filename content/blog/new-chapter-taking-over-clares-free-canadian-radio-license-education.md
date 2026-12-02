@@ -30,6 +30,8 @@ editPost:
 editorNotes:
   - "Broken link: [Clares](clares.ca) is relative -> https://clares.ca"
   - "Body starts with an H1 repeating the title, so the title shows twice"
+# Old URL from before posts moved under /blog/
+aliases: ["/2023/07/new-chapter-im-taking-over-clares/"]
 ---
 # I'm Taking Over Clares!
 

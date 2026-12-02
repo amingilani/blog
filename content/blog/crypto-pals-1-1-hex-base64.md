@@ -26,6 +26,8 @@ editorNotes:
   - "Typo: 'where I say the message' -> 'saw'"
   - "Code: b2a_base64(newline=False) output comment shows a trailing \\n that wouldn't be there"
   - "Title style: 'Cryptopals' here vs 'Crypto Pals' in parts 2 and 3"
+# Old URL from before posts moved under /blog/
+aliases: ["/2021/05/cryptopals-1-of-set-1-hex-to-base64/"]
 ---
 
 Initially, I went in a completely different direction by converting to a decimal and then mapping to a base64 number, but I learned more about [Base64](https://tools.ietf.org/html/rfc3548.html)'s input scheme while solving this. Eventually I figured out the solution, it wasn't mathematical, it required learning about Base64.

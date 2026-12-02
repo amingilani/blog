@@ -25,6 +25,8 @@ editPost:
 editorNotes:
   - "Code comment '# convert the to decimal' -> '# convert to hex'"
   - "Title style: 'Crypto Pals' vs 'Cryptopals' in part 1"
+# Old URL from before posts moved under /blog/
+aliases: ["/2021/05/crypto-pals-2-of-set-1-fixed-xor/"]
 ---
 
 I found this a bit too easy. My first solution worked well, and I didn't learn anything new by attempting this challenge.
