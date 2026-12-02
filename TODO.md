@@ -108,7 +108,7 @@ Ordered roughly by priority within each section.
 - [ ] Run a Lighthouse pass on the binary search post (iframe + MathJax + player JS).
 
 ### Tooling and workflow
-- [ ] Add a GitHub Action that runs `hugo --gc --minify` on PRs (and the animations build), so theme or Hugo upgrades fail in CI instead of on Netlify.
+- [x] Add a GitHub Action that builds on PRs and deploys on `main` (`.github/workflows/deploy.yml`). The animations build is still to add if that branch returns.
 - [ ] Add a link checker (`lychee` or `htmltest`) to catch dead external links. Older posts link to many external resources.
 - [ ] Add markdownlint / Prettier for content consistency.
 - [ ] Renovate or Dependabot for the theme submodule and `animations/` npm deps.
