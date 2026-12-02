@@ -1,0 +1,5 @@
+/* Make links in the profile-mode tagline look like links (the theme resets
+   link styles globally and only restores them inside post content). */
+.profile_inner span a {
+  box-shadow: 0 1px 0;
+}

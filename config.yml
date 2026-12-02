@@ -64,18 +64,11 @@ params:
     profileMode:
         enabled: true # needs to be explicitly set
         title: Amin Gilani's Blog
-        subtitle: "Lead Software Engineer at Wave. I write about software, security, and amateur radio."
+        subtitle: "Lead Software Engineer at Wave. I write about software, security, and amateur radio. [Read my blog](/posts/)."
         imageUrl: "https://www.gravatar.com/avatar/e97345f1125996ea6e1a8394fd45da28?s=500"
         imageWidth: 120
         imageHeight: 120
         imageTitle: Amin Shah Gilani
-        buttons:
-            - name: Posts
-              url: posts
-            - name: Tags
-              url: tags
-            - name: Resume
-              url: "https://www.toptal.com/resume/amin-shah-gilani"
 
     # home-info mode
     homeInfoParams:
