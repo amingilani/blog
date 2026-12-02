@@ -9,14 +9,15 @@ ShowBreadCrumbs: false
 searchHidden: true
 ---
 
-I'm Amin Shah Gilani, a Lead Software Engineer at [Wave](https://www.waveapps.com),
-living in the Greater Toronto Area.
+Hi, I'm Amin
+
+I'm a dad, and I like building systems and software, experimenting with radios, adventuring in nature, playing music, and writing about what I learn along the way. 
 
 I'm also a licensed amateur radio operator (VE3EQL), and I run
 [Clares](https://clares.ca), a free study resource for the Canadian Basic and
 Advanced amateur radio exams.
 
-Want to chat? [Say hello](mailto:helloamin@gilani.me?subject=Hi%2C%20I%20was%20on%20your%20site).
+I live and work in the Greater Toronto Area 🇨🇦. Want to chat? [Say hello](mailto:helloamin@gilani.me?subject=Hi%2C%20I%20was%20on%20your%20site).
 
 ## Things I've done
 
@@ -28,15 +29,6 @@ Want to chat? [Say hello](mailto:helloamin@gilani.me?subject=Hi%2C%20I%20was%20o
 [Coinbase BitHack v2](https://web.archive.org/web/20160330213222/https://blog.coinbase.com/2015/07/02/coinbase-announces-winners-of-bithack-v2/),
 taking first prize out of 300+ global entries, and Throwathon, a national
 hackathon at LUMS.
-
-**Built:**
-
-- [Scruffy](https://github.com/amingilani/scruffy), a watchdog that continuously
-  tests and reports the quality of your internet connection
-- [ChronoPill](https://github.com/amingilani/chronopill), networked Time Machine
-  backups on a Raspberry Pi
-- [Project C.A.R.E.](https://care.gilani.me), a civic reporting tool against
-  child begging
 
 **Been in the news:**
 [Dawn](https://web.archive.org/web/20180507032518/https://www.dawn.com/news/1222661),
