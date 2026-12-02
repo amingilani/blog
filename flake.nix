@@ -1,9 +1,8 @@
 {
-  description = "blog.gilani.me: Hugo site (PaperMod theme)";
+  description = "amin.gilani.me: Hugo site (PaperMod theme) deployed as a Cloudflare Worker";
 
-  # flake.lock pins nixpkgs to a revision whose Hugo matches HUGO_VERSION in
-  # netlify.toml. When bumping one, bump the other (`nix flake update`, then
-  # check `hugo version`).
+  # flake.lock pins the Hugo and Wrangler versions used both locally and by the
+  # deploy workflow (.github/workflows/deploy.yml). Bump with `nix flake update`.
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
   outputs = { self, nixpkgs }:
