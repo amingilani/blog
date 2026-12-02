@@ -15,7 +15,7 @@
       devShells = forAllSystems (pkgs: {
         default = pkgs.mkShell {
           packages = [
-            pkgs.hugo # site generator (extended edition)
+            pkgs.hugo # site generator (standard edition is enough: no Sass)
             pkgs.git # theme is a git submodule; also used by enableGitInfo
           ];
           shellHook = ''

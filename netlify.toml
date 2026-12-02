@@ -5,7 +5,7 @@ command = "hugo --gc --minify"
 # Applies to every deploy context. Keep in sync with the local Hugo version.
 # PaperMod requires Hugo >= 0.146.0 (themes/PaperMod/theme.toml).
 [build.environment]
-HUGO_VERSION = "0.167.0"
+HUGO_VERSION = "0.170.0"
 HUGO_ENABLEGITINFO = "true"
 
 [context.production.environment]
