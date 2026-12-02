@@ -2,7 +2,7 @@
 title: "I've Set Up My Blog Yet Again"
 date: 2021-05-08T22:36:03-04:00
 draft: false
-tags: ["meta"]
+tags: []
 author: "Amin Shah Gilani"
 showToc: true
 TocOpen: false

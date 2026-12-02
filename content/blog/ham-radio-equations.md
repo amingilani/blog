@@ -2,7 +2,7 @@
 title: "Essential Equations for Amateur Radio Operators: A Handy Reference"
 date: 2023-06-24T01:53:15-04:00
 draft: false
-tags: ["amateur radio", "study guide", "equations", "exam preparation"]
+tags: ["amateur radio"]
 author: "Amin Shah Gilani"
 showToc: true
 TocOpen: true

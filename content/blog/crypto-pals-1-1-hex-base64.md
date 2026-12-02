@@ -2,7 +2,7 @@
 title: "Cryptopals 1 of Set 1: Hex to Base64"
 date: 2021-05-09T02:08:44-04:00
 draft: false
-tags: ["cryptopals", "crypto"]
+tags: ["cryptography"]
 author: "Amin Shah Gilani"
 showToc: true
 TocOpen: false

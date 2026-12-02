@@ -2,7 +2,7 @@
 title: "Generating a Secure Passphrase"
 date: 2022-12-24T21:05:42-05:00
 draft: true 
-tags: ["security", "crypto"]
+tags: ["cryptography"]
 author: "Amin Shah Gilani"
 showToc: true
 TocOpen: false

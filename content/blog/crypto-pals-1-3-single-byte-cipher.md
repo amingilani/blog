@@ -2,7 +2,7 @@
 title: "Crypto Pals 3 of Set 1: Single Byte Cipher"
 date: 2021-05-09T22:14:44-04:00
 draft: false
-tags: ["cryptopals", "crypto"]
+tags: ["cryptography"]
 author: "Amin Shah Gilani"
 showToc: true
 TocOpen: false

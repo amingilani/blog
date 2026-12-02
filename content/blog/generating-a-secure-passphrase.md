@@ -2,7 +2,7 @@
 title: "Secure Passwords 1: Making a Good Password"
 date: 2022-12-24T21:05:42-05:00
 draft: false
-tags: ["security", "crypto", "authentication"]
+tags: ["cryptography"]
 author: "Amin Shah Gilani"
 showToc: true
 TocOpen: false

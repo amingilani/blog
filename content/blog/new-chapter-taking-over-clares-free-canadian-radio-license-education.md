@@ -2,7 +2,7 @@
 title: "New Chapter: I'm Taking Over Clares!"
 date: 2023-07-12T19:16:00-04:00
 draft: false
-tags: ["amateur radio", "news update", "clares", "new era"]
+tags: ["amateur radio"]
 author: "Amin Shah Gilani"
 showToc: false
 TocOpen: true

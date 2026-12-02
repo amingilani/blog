@@ -43,3 +43,10 @@ from = "/2023/*"
 to = "/blog/2023/:splat"
 status = 301
 force = true
+
+# The "crypto" tag was renamed to "cryptography".
+[[redirects]]
+from = "/tags/crypto/*"
+to = "/tags/cryptography/:splat"
+status = 301
+force = true

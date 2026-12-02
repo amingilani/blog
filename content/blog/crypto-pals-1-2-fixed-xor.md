@@ -2,7 +2,7 @@
 title: "Crypto Pals 2 of Set 1: Fixed XOR"
 date: 2021-05-09T04:11:07-04:00
 draft: false
-tags: ["cryptopals", "crypto"]
+tags: ["cryptography"]
 author: "Amin Shah Gilani"
 showToc: true
 TocOpen: false
