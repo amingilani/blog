@@ -7,7 +7,7 @@ Ordered roughly by priority within each section.
 
 - [x] **Remove `polyfill.io` scripts.** The domain was hijacked in 2024 and served malware. It is loaded on
       *every page* from `layouts/partials/extend_head.html:18`, and again inline in
-      `content/posts/setup-yet-another-blog.md`, `how-i-got-my-amateur-radio-license-canada.md` and
+      `content/blog/setup-yet-another-blog.md`, `how-i-got-my-amateur-radio-license-canada.md` and
       `python-assert.md`. MathJax 3 doesn't need it; just delete the lines.
 - [x] **Placeholder cover images ship as real `og:image` tags.** Posts with `cover.image: "<image path/url>"`
       render `<meta property="og:image" content="https://blog.gilani.me/%3Cimage%20path/url%3E">`

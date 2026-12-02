@@ -21,6 +21,7 @@ markup:
 
 
 params:
+    mainSections: ["blog"]  # the section that holds posts (content/blog)
     env: production # to enable google analytics, opengraph, twitter-cards and schema.
     title: Amin Gilani's Blog
     description: "Amin Gilani's Blog"
@@ -64,7 +65,7 @@ params:
     profileMode:
         enabled: true # needs to be explicitly set
         title: Amin Gilani's Blog
-        subtitle: "Lead Software Engineer at Wave. I write about software, security, and amateur radio. [Read my blog](/posts/)."
+        subtitle: "Lead Software Engineer at Wave. I write about software, security, and amateur radio. [Read my blog](/blog/)."
         imageUrl: "https://www.gravatar.com/avatar/e97345f1125996ea6e1a8394fd45da28?s=500"
         imageWidth: 120
         imageHeight: 120
@@ -109,7 +110,7 @@ menu:
     main:
         - identifier: blog
           name: blog
-          url: /posts/
+          url: /blog/
           weight: 5
         - identifier: tags
           name: tags
@@ -124,4 +125,4 @@ taxonomies:
   tag: tags
 
 permalinks:
-  posts: /:year/:month/:title/
+  blog: /:year/:month/:title/
