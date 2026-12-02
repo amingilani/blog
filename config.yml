@@ -4,6 +4,7 @@ paginate: 5
 theme: PaperMod
 
 enableRobotsTXT: true
+capitalizeListTitles: false  # show tags exactly as written (lowercase)
 buildDrafts: false
 buildFuture: false
 buildExpired: false
