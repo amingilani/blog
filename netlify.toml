@@ -17,9 +17,29 @@ command = "hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL"
 [context.branch-deploy]
 command = "hugo --gc --minify -b $DEPLOY_PRIME_URL"
 
-# The post list moved from /posts/ to /blog/. Post URLs themselves are unchanged.
+# The post list moved from /posts/ to /blog/.
 [[redirects]]
 from = "/posts/*"
 to = "/blog/:splat"
+status = 301
+force = true
+
+# Posts moved from /:year/:month/:title/ to /blog/:year/:month/:title/.
+# One rule per year that has posts; add a rule here only if an old-style URL ever existed for that year.
+[[redirects]]
+from = "/2021/*"
+to = "/blog/2021/:splat"
+status = 301
+force = true
+
+[[redirects]]
+from = "/2022/*"
+to = "/blog/2022/:splat"
+status = 301
+force = true
+
+[[redirects]]
+from = "/2023/*"
+to = "/blog/2023/:splat"
 status = 301
 force = true
